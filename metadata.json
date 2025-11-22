@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Six Player Color Bid",
+  "description": "A strategic 6-player card game with bidding, secret trumps, and team play. Features semi-natural shuffling and AI opponents.",
+  "requestFramePermissions": []
+}
